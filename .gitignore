@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.env
+*.xlsx
+*.xls
+.DS_Store
+output/
